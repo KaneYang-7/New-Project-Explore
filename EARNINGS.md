@@ -58,12 +58,14 @@ the numbers show. The numbers are what matter.
 - [ ] Commentary on seat compression / "AI anxiety" among customers
 - [ ] FY27 full-year guide raise or hold
 
-### Result (fill in after the call)
+### Result (auto-updated by `scripts/update_earnings.py CRM`)
+<!-- RESULTS:CRM:START -->
 - Revenue: _TBD_
-- EPS: _TBD_
+- EPS (GAAP): _TBD_
+- EPS (non-GAAP): _TBD_
 - Agentforce ARR: _TBD_
 - Stock reaction: _TBD_
-- Key quote: _TBD_
+<!-- RESULTS:CRM:END -->
 
 ---
 
@@ -86,12 +88,15 @@ the numbers show. The numbers are what matter.
 - [ ] Net revenue retention (NRR) — leading indicator for consumption model
 - [ ] Full-year guide raise
 
-### Result (fill in after the call)
+### Result (auto-updated by `scripts/update_earnings.py SNOW`)
+<!-- RESULTS:SNOW:START -->
+- Revenue: _TBD_
 - Product revenue: _TBD_
-- EPS: _TBD_
+- EPS (GAAP): _TBD_
+- EPS (non-GAAP): _TBD_
 - NRR: _TBD_
 - Cortex / AI commentary: _TBD_
-- Stock reaction: _TBD_
+<!-- RESULTS:SNOW:END -->
 
 ---
 
@@ -114,12 +119,14 @@ category is among the most exposed).
 - [ ] Net new paid customers (especially in $100K+ cohort)
 - [ ] Whether AI startups are visibly taking share
 
-### Result (fill in after the call)
+### Result (auto-updated by `scripts/update_earnings.py ASAN`)
+<!-- RESULTS:ASAN:START -->
 - Revenue: _TBD_
-- EPS: _TBD_
+- EPS (GAAP): _TBD_
+- EPS (non-GAAP): _TBD_
 - AI Studio ARR: _TBD_
 - Net new ARR mix: _TBD_
-- Stock reaction: _TBD_
+<!-- RESULTS:ASAN:END -->
 
 ---
 
@@ -133,11 +140,14 @@ category is among the most exposed).
 - [ ] Net new Atlas customers and consumption trends
 - [ ] FY27 guide direction
 
-### Result (fill in after the call)
+### Result (auto-updated by `scripts/update_earnings.py MDB`)
+<!-- RESULTS:MDB:START -->
 - Revenue: _TBD_
 - Atlas growth: _TBD_
-- EPS: _TBD_
+- EPS (GAAP): _TBD_
+- EPS (non-GAAP): _TBD_
 - AI commentary: _TBD_
+<!-- RESULTS:MDB:END -->
 
 ---
 
